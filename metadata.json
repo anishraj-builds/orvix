@@ -1,0 +1,6 @@
+{
+  "name": "ORVIX — Universal Digital Handover System",
+  "description": "Preserve institutional knowledge, transfer responsibilities cleanly, and verify successor readiness with pseudonymous privacy and Gemini-powered continuity intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
